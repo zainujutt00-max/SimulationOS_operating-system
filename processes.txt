@@ -1,0 +1,12 @@
+# SimulationOS Saved Processes
+# Format: pid|name|owner|arrival|burst|memory_kb|priority|state|parent|children
+4559|a|jutt-saab|5|7|3|2|TERMINATED||
+7443|b|jutt-saab|5|7|4|1|TERMINATED||
+8852|d|jutt-saab|6|7|3|3|TERMINATED||
+5197|c|jutt-saab|5|7|3|2|TERMINATED||
+2639|e|jutt-saab|5|7|3|2|READY||
+2560|f|jutt-saab|6|8|5|3|READY||
+5930|e|jutt-saab|5|7|448|2|READY||
+8856|e|jutt-saab|5|7|448|2|READY||
+8381|e|jutt-saab|5|7|448|2|READY||
+1686|k|jutt-saab|4|7|9|1|READY||
